@@ -17,10 +17,10 @@
   the iteration process.
 -->
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
+**Language/Version**: Python 3.12+
+**Primary Dependencies**: uv, pytest
 **Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
+**Testing**: pytest
 **Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
 **Project Type**: [single/web/mobile - determines source structure]  
 **Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
@@ -31,7 +31,14 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **TDD**: Are tests written before implementation?
+- [ ] **Python 3.12+ & Type Hints**: Is the code using Python 3.12+ and have type hints?
+- [ ] **Clean Code**: Is the code clean and readable?
+- [ ] **ADRs**: Are important decisions documented with ADRs?
+- [ ] **OOP Principles**: Does the code follow SOLID, DRY, KISS?
+- [ ] **Tests Pass**: Do all tests pass?
+- [ ] **Code Coverage**: Is code coverage at least 80%?
+- [ ] **Dataclasses**: Are dataclasses used for data structures?
 
 ## Project Structure
 
